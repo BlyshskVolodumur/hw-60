@@ -1,0 +1,9 @@
+{
+  "name": "my-node-project",
+  "version": "1.0.0",
+  "description": "Мій перший проєкт на Node.js",
+  "author": "Володимир",
+  "scripts": {
+    "start": "node main.js"
+  }
+}
